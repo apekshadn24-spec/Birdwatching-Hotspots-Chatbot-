@@ -1,0 +1,5 @@
+{
+  "name": "Birdwatching Hotspots Chatbot",
+  "description": "An interactive tool to discover top birdwatching locations. Users can search for hotspots, view details, and chat with an AI guide powered by Gemini for more information.",
+  "requestFramePermissions": []
+}
